@@ -18,4 +18,5 @@ The following sensors are supported currently (more may be added in future)
 * BME280 Temperature/Humidity/Pressure sensor
 * DS18B20 Temperature sensor
 * TSL2591 Light sensor
+
 Should you have another sensor that you would like to be supported, create an issue.
